@@ -1,0 +1,18 @@
+## Visual Studio Temp Files and Cache
+.vs/
+[Db]bin/
+[Db]obj/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+## Packages and Build Artifacts
+.nuget/
+packages/
+*.nupkg
+
+## OS generated files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
