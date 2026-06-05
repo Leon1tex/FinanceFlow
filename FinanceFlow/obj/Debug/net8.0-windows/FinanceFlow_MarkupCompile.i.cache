@@ -10,11 +10,11 @@ none
 false
 TRACE;DEBUG;NET;NET8_0;NETCOREAPP
 C:\Users\vkash\Desktop\Portfolio\FinanceFlowSolution\FinanceFlow\App.xaml
-5-1592567635
+10-1240011010
 
-6-2075824232
+14-1665051832
 2081516117644
-MainWindow.xaml;Styles\ButtonStyles.xaml;Styles\Colors.xaml;Styles\SidebarStyles.xaml;Styles\TextBoxStyles.xaml;
+MainWindow.xaml;Styles\ButtonStyles.xaml;Styles\Colors.xaml;Styles\ComboBoxStyles.xaml;Styles\DataGridStyles.xaml;Styles\ModernControlsStyles.xaml;Styles\ScrollbarStyle.xaml;Styles\SidebarStyles.xaml;Styles\TextBoxStyles.xaml;Views\TransactionsView.xaml;
 
 False
 

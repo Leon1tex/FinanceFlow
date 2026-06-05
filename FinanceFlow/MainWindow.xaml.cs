@@ -12,6 +12,7 @@ using System.Windows.Media;
 using System.Windows.Media.Imaging;
 using System.Windows.Navigation;
 using System.Windows.Shapes;
+using FinanceFlow.Views;
 
 namespace FinanceFlow
 {
@@ -20,6 +21,7 @@ namespace FinanceFlow
     /// </summary>
     public partial class MainWindow : Window
     {
+        private object _dashboardCache;
         public MainWindow()
         {
             InitializeComponent();
@@ -46,6 +48,33 @@ namespace FinanceFlow
                 }
             };
 
+            _dashboardCache = ActiveScreen.Content;
+        }
+
+        private void BtnMain_Click(object sender, RoutedEventArgs e)
+        {
+            ActiveScreen.Content = _dashboardCache;
+        }
+
+        private void BtnTransactions_Click(object sender, RoutedEventArgs e)
+        {
+            ActiveScreen.Content = new TransactionsView();
+        }
+
+        private void BtnAnalytics_Click(object sender, RoutedEventArgs e)
+        {        
+        }
+
+        private void BtnHistory_Click(object sender, RoutedEventArgs e)
+        {
+        }
+        
+        private void BtnSettings_Click(object sender, RoutedEventArgs e)
+        {
+        }
+       
+        private void BtnAboutUs_Click(object sender, RoutedEventArgs e)
+        {
         }
 
     }

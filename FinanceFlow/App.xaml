@@ -13,6 +13,10 @@
                 <ResourceDictionary Source="Styles/ButtonStyles.xaml"/>
                 <ResourceDictionary Source="Styles/SidebarStyles.xaml"/>
                 <ResourceDictionary Source="Styles/TextBoxStyles.xaml"/>
+                <ResourceDictionary Source="Styles/DataGridStyles.xaml"/>
+                <ResourceDictionary Source="Styles/ComboBoxStyles.xaml"/>
+                <ResourceDictionary Source="Styles/ModernControlsStyles.xaml"/>
+                <ResourceDictionary Source="Styles/ScrollbarStyle.xaml"/>
 
             </ResourceDictionary.MergedDictionaries>
             
